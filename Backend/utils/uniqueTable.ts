@@ -4,14 +4,18 @@ dotenv.config();
 import { Redis } from "@upstash/redis";
 
 const redis = new Redis({
-    url: "https://elegant-pika-60984.upstash.io",
+    url: "https://merry-gorilla-235493.upstash.io",
     token: process.env.REDIS_PASSWORD,
 });
 
 async function getUniqueRandomValue(tables: string[], medium_tables: string) {
+
+    console.log("Hello")
     // Step 1: Get the current list of used values
     const raw = await redis.get(medium_tables);
+    console.log(raw)
     const used = raw ? raw : [];
+    
 
     // Step 2: Reset if all have been used
     if (used.length >= 10) {
