@@ -50,6 +50,7 @@ const musicTables = [
     "album_late2000sindie",
     "album_luxelitesources",
     "album_magicsheet",
+    "album_mallscreamo",
     "album_mallsoft",
     "album_mathpop",
     "album_mathpostemo",
@@ -205,6 +206,7 @@ const allTables = [
     "album_late2000sindie",
     "album_luxelitesources",
     "album_magicsheet",
+    "album_mallscreamo",
     "album_mallsoft",
     "album_mathpop",
     "album_mathpostemo",
@@ -430,7 +432,8 @@ const musicTablesMap = {
     album_top80s: "Top 80s albums",
     album_top90s: "Top 90s albums",
     album_top2026: "Top 2026 albums",
-    album_troystop: "Troys top albums"
+    album_troystop: "Troys top albums",
+    album_mallscreamo: "Top mall screamo"
 };
 
 const filmTablesMap = {
