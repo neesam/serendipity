@@ -18,7 +18,7 @@ async function getUniqueRandomValue(tables: string[], medium_tables: string) {
     
 
     // Step 2: Reset if all have been used
-    if (used.length >= 10) {
+    if (used.length >= 110) {
         await redis.del(medium_tables);
         return getUniqueRandomValue(tables, medium_tables); // Recursive call after reset
     }
