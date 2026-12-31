@@ -100,6 +100,9 @@ const musicTables = [
     "album_toprap",
     "album_toprock",
     "album_topsingersongwriter",
+    "album_top100",
+    "album_top500",
+    "album_top1000",
     "album_top2026",
     "album_top2000s",
     "album_top2010s",
@@ -255,6 +258,9 @@ const allTables = [
     "album_telepath",
     "album_telepathsources",
     "album_tolisten",
+    "album_top100",
+    "album_top500",
+    "album_top1000",
     "album_top2026",
     "album_top2000s",
     "album_top2010s",
@@ -475,7 +481,10 @@ const musicTablesMap = {
     album_topr_b: "Top r&b/funk/soul albums",
     album_toprap: "Top rap albums",
     album_toprock: "Top rock albums",
-    album_topsingersongwriter: "Top singer songwriter albums"
+    album_topsingersongwriter: "Top singer songwriter albums",
+    album_top100: "Top 100 RYM albums",
+    album_top500: "Top 500 RYM albums",
+    album_top1000: "Top 1000 RYM albums",
 };
 
 const filmTablesMap = {
